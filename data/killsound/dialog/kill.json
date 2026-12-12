@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "击杀音效",
+  "external_title": "击杀音效",
+  "columns": 2,
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": "选择你听到的击杀音效。只影响自己，切换后立即生效。"
+    }
+  ],
+  "actions": [
+    {
+      "label": "钟 + 电子",
+      "tooltip": "默认：bell + bit",
+      "width": 160,
+      "action": {
+        "type": "run_command",
+        "command": "/function killsound:preset/1"
+      }
+    },
+    {
+      "label": "钟（单层）",
+      "tooltip": "bell 单层",
+      "width": 160,
+      "action": {
+        "type": "run_command",
+        "command": "/function killsound:preset/2"
+      }
+    },
+    {
+      "label": "紫水晶",
+      "tooltip": "amethyst chime",
+      "width": 160,
+      "action": {
+        "type": "run_command",
+        "command": "/function killsound:preset/3"
+      }
+    },
+    {
+      "label": "经验球",
+      "tooltip": "experience orb",
+      "width": 160,
+      "action": {
+        "type": "run_command",
+        "command": "/function killsound:preset/4"
+      }
+    },
+    {
+      "label": "查看当前设置",
+      "width": 160,
+      "action": {
+        "type": "run_command",
+        "command": "/function killsound:preset/list"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 160
+  }
+}

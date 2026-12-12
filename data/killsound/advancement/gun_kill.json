@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "gun_kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:player"
+          }
+        },
+        "killing_blow": {
+          "tags": [
+            {
+              "expected": true,
+              "id": "#killsound:gun"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "killsound:on_kill"
+  }
+}
